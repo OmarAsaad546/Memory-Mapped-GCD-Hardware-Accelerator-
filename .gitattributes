@@ -1,0 +1,7 @@
+# Treat Verilog files as text and normalize line endings
+*.v text eol=lf
+*.sv text eol=lf
+
+# Optional: normalize other text files
+*.txt text eol=lf
+*.md text eol=lf

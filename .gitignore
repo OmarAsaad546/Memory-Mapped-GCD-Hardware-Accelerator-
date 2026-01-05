@@ -1,0 +1,21 @@
+# Vivado project folders to ignore
+*.log
+*.jou
+*.wdb
+*.str
+*.ltx
+*.backup
+*.checkpoint
+*.html
+*.zip
+*.mem
+*.bin
+
+# Vivado simulation/build folders
+*.sim
+*.cache
+*.hw
+*.ip_user_files
+
+# Other unwanted stuff
+*.xpr  # optional: if you want to not track the project file
